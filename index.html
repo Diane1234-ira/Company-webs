@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kira Clinic</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* HEADER */
+
+        header{
+            background:rgb(8, 235, 8);
+            padding:15px 40px;
+            width:83.7%;
+        }
+
+        .header-content{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            font-size:28px;
+        }
+
+        header h1{
+            color:white;
+            margin:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-size:24px;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            position:relative;
+            width:90%;
+            height:400px;
+            overflow:hidden;
+        }
+
+        .hero-image{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+        }
+
+        /* OVERLAY */ 
+
+        .overlay{
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.4);
+        }
+
+        /* HERO CONTENT */
+
+        .hero-content{
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%,-50%);
+            text-align:center;
+            color:white;
+            display:block;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:10px;
+        }
+
+        .hero-content p{
+            font-size:24px;
+            margin-bottom:25px;
+        }
+
+        /* BUTTONS */
+
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .btn{
+            padding:14px 28px;
+            border-radius:6px;
+            text-decoration:none;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        /* GET STARTED */
+
+        .primary{
+            background:green;
+            color:white;
+        }
+
+        /* CONTACT US */
+
+        .secondary{
+            background:yellow;
+            color:black;
+        }
+
+        /* SERVICES */
+
+        section h2{
+            text-align:center;
+            margin-top:40px;
+            font-size:40px;
+        }
+
+        .section{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:20px;
+            margin:40px;
+            flex-wrap:wrap;
+        }
+
+        .section img{
+            width:450px;
+            height:250px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+
+        .text-block{
+            max-width:400px;
+            font-size:28px;
+            line-height:1.6;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#222;
+            color:white;
+            display:flex;
+            justify-content:space-around;
+            padding:40px;
+            flex-wrap:wrap;
+        }
+
+        footer a{
+            color:white;
+            text-decoration:none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>🛡️ Kira Clinic</h1>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="services.html">Services<a>
+                <a href="parternership.html">Parternership</a>
+                <a href="our docter">Our docter<a>
+                <a href="about">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <!-- image 2.PNG -->
+
+         <img src="image 2.PNG" alt="Clinic Image" class="hero-image">
+
+        <!-- Overlay -->
+
+        <div class="overlay"></div>
+
+        <!-- HERO CONTENT -->
+
+        <div class="hero-content">
+
+            <h1>Welcome to Kira Clinic</h1>
+
+            <p>
+                We are clinic that offers consultation and treat various sickness
+            </p>
+
+             <div class="buttons">
+
+                <a href="#" class="btn primary">
+                    Get Started
+                </a>
+
+                <a href="#" class="btn secondary">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+
+    <section>
+
+        <h2>Our Services</h2>
+
+        <!-- image 1.PNG -->
+
+        <div class="section">
+
+            <img src="image 1.PNG" alt="Treatment">
+
+            <div class="text-block">
+
+                <b>Treatment for Illness</b><br><br>
+   lorem ipsusit a meet,consecteture adipiscing elit vitae .imperdit tellus duiarscu mouris nequi,neque tellus at mars  phat
+             era vitae nunc ferimentum. quisque potent,ullamr coper aget ultricles pretium ante.lomem<br>
+                
+
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <div class="text-block">
+
+                <b>Basic Laboratory</b><br>
+                
+
+lo
+            </div>
+
+            <img src="image 3.PNG" alt="Lab Services">
+
+        </div>
+
+        <div class="section">
+
+            <img src="image 4.PNG" alt="Vaccination">
+
+            <div class="text-block">
+
+                <b>Vaccination for All</b><br><br>
+
+                We offer vaccinations for children, parents, and mothers.<br>
+                Our skilled doctors provide accessible and reliable care.
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div>
+
+            <p>
+                <strong>KIRA CLINIC</strong><br>
+                Rwanda, Nyagatare District<br>
+                Street: KV20ST<br>
+                Phone:250 787 888 886<br>
+                Email:info@kiraclinic.com<br>
+            </p>
+
+        </div>
+
+        <div>
+
+            <p>
+                <strong>Our Services:</strong><br>
+                > Consultation<br>
+                > Hospital<br>
+                > Deposit<br>
+                > Consultation<br>
+            </p>
+
+        </div>
+
+        <div>
+
+            <p>Follow Us:</p>
+
+            > Facebook<br>
+            > Twitter<br>
+            > Linkodin<br>
+            > YouTube<br>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
